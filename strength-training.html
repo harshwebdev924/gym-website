@@ -56,6 +56,30 @@
       object-fit: contain;
     }
 
+    .nav-link {
+      color: white !important;
+      transition: 0.3s;
+    }
+
+    .nav-link:hover {
+      color: #ea7507 !important
+    }
+
+    .navbar-collapse button {
+      background-color: transparent;
+      color: #fafafa;
+      font-size: 20px;
+      border: 2px solid #ea7507;
+      border-radius: 10px;
+      margin-right: 20px;
+      padding: 5px 15px;
+      transition: 0.3s;
+    }
+
+    .navbar-collapse button:hover {
+      box-shadow: 1px 1px 9px #ea7507;
+    }
+
     .header-img {
       background-image: url(images/strength-training-header-img.jpeg);
       width: 100%;
@@ -65,13 +89,15 @@
       position: relative;
       margin-top: 96px;
     }
-    @media(max-width:576px){
-      .header-img{
+
+    @media(max-width:576px) {
+      .header-img {
         background-position: 70% center;
       }
     }
-    @media(min-width:576px) and (max-width:991px){
-         .header-img{
+
+    @media(min-width:576px) and (max-width:991px) {
+      .header-img {
         background-position: 65% center;
       }
     }
@@ -79,11 +105,6 @@
     .theme-org {
       color: #ea7507;
     }
-
-    /* .header-text {
-      padding-left: 90px;
-      padding-top: 200px;
-    } */
 
     .header-text h1 {
       color: aliceblue;
@@ -103,29 +124,39 @@
     }
 
     .header-text button {
+      border: 2px solid #f5f2f0;
       background-color: #ea7507;
-      border: 0px;
-      color: black;
+      padding: 10px 25px;
+      color: #fafafa;
       font-weight: bold;
+      border-radius: 20px;
+      font-size: 18px;
+      transition: 0.3s ease-in-out;
     }
-    @media(max-width:576px){
-      .header-text h1{
-        font-size:40px
-      }
-      .header-text span{
-        font-size:50px;
-      }
-      .header-text button{
-        padding:10px;
-        font-size: 10px;
-      }
+
+    .header-text button:hover {
+      background-color: #fafafa;
+      color: #ea7507;
+      border: 2px solid #ea7507;
     }
-    @media(min-width:576px)and ( max-width:976px){
-      .header-text h1{
-        font-size:45px
+
+    @media(max-width:576px) {
+      .header-text h1 {
+        font-size: 40px
       }
-      .header-text span{
-        font-size:50px
+
+      .header-text span {
+        font-size: 50px;
+      }
+
+
+    @media(min-width:576px)and (max-width:976px) {
+      .header-text h1 {
+        font-size: 45px
+      }
+
+      .header-text span {
+        font-size: 50px
       }
     }
 
@@ -169,162 +200,192 @@
       font-weight: lighter;
       color: #fdfcfa;
     }
-    @media(min-width:992px) and (max-width:1126px){
-      .strength i{
+
+    @media(min-width:992px) and (max-width:1126px) {
+      .strength i {
         width: 60px;
         height: 60px;
-        font-size:28px;
+        font-size: 28px;
         padding: 15px 0px;
       }
-      .strength p{
-        font-size:18px
+
+      .strength p {
+        font-size: 18px
       }
-      .strength span{
-        font-size:15px;
+
+      .strength span {
+        font-size: 15px;
       }
     }
-    
-    @media(min-width:834px) and (max-width:992px){
-      .strength i{
+
+    @media(min-width:834px) and (max-width:992px) {
+      .strength i {
         width: 40px;
         height: 40px;
-        font-size:25px;
+        font-size: 25px;
         padding: 15px 0px;
       }
-      .strength p{
-        font-size:15px
+
+      .strength p {
+        font-size: 15px
       }
-      .strength span{
-        font-size:12px;
+
+      .strength span {
+        font-size: 12px;
       }
     }
-    
-     @media(min-width:768px) and (max-width:834px){
-      .strength i{
+
+    @media(min-width:768px) and (max-width:834px) {
+      .strength i {
         width: 33px;
         height: 33px;
-        font-size:17px;
+        font-size: 17px;
         padding: 0px 0px;
       }
-      .strength p{
-        font-size:12px
+
+      .strength p {
+        font-size: 12px
       }
-      .strength span{
-        font-size:10px;
+
+      .strength span {
+        font-size: 10px;
       }
     }
-     .card-img{
+
+    .card-img {
       background: none;
       border-right: 1px solid white;
-      /* height: 5%; */
-     }
-     .choose-card{
-        transform :scale(1);
-                 transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1),
+    }
+
+    .choose-card {
+      transform: scale(1);
+      transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1),
         box-shadow 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
     }
-    .choose-card:hover{
-                transition: ease-in 0.4s;
-        transform: translatey(-8px);
-        box-shadow: 0px 0px 8px hsl(27, 85%, 61%);transition-duration: ;
+
+    .choose-card:hover {
+      transition: ease-in 0.4s;
+      transform: translatey(-8px);
+      box-shadow: 0px 0px 8px hsl(27, 85%, 61%);
     }
-    
-    .whychoose-text p{
+
+    .whychoose-text p {
       color: #fafafa;
       font-size: 20px;
       padding-top: 15px;
     }
-    .whychoose-text h1{
+
+    .whychoose-text h1 {
       color: white;
       font-size: 55px;
       padding-bottom: 10px;
     }
-    .whychoose-text span{
+
+    .whychoose-text span {
       color: #ea7507;
     }
 
-      @media(max-width:576px){
-      .whychoose-text h1{
-        font-size:30px;
-      }
-    }
-    @media(min-width:576px) and (max-width:976px){
-      .whychoose-text h1{
-        font-size:45px;
+    @media(max-width:576px) {
+      .whychoose-text h1 {
+        font-size: 30px;
       }
     }
 
-     .why-choose i{
-            font-size:70px
-     }
-     .why-choose h4{
+    @media(min-width:576px) and (max-width:976px) {
+      .whychoose-text h1 {
+        font-size: 45px;
+      }
+    }
+
+    .why-choose i {
+      font-size: 70px
+    }
+
+    .why-choose h4 {
       color: #fdfcfa;
       font-weight: bold;
-     }
-     .why-choose p
-     {
+    }
+
+    .why-choose p {
       color: #fdfcfa;
     }
-@media(max-width:576px){
-.card-img{
-  border-right:none;
-  border-bottom:1px solid white
-}
-}
-@media(min-width:576px) and (max-width:991px){
-  .card-img{
-    border-right:none;
-  }
-  .border-middle{
-    border-left: 1px solid #fafafa;
-  }
-}
-.footer-img{
-  background-image: url(images/footer-image.jpeg);
-  background-size: cover;
-  background-position: center;
-  width: 100%;
-    padding-bottom: 150px;
-  border: 1px solid gray;
-  border-radius: 10px;
-}
-.footer-text button{
-  border: 1px solid #ea7507;
-  background-color: #ea7507;
-  padding: 10px 25px;
-  color: black;
-  font-weight: bold;
 
-}
-@media(max-width:576px){
-  .footer-img{
-    min-height: 400px;
-    background-position: 80% center;
-  }
-}
-@media(min-width:576px) and (max-width:967px){
-  .footer-img{
-    background-position:70% center;
-  }
-}
+    @media(max-width:576px) {
+      .card-img {
+        border-right: none;
+        border-bottom: 1px solid white
+      }
+    }
+
+    @media(min-width:576px) and (max-width:991px) {
+      .card-img {
+        border-right: none;
+      }
+
+      .border-middle {
+        border-left: 1px solid #fafafa;
+      }
+    }
+
+    .footer-img {
+      background-image: url(images/footer-image.jpeg);
+      background-size: cover;
+      background-position: center;
+      width: 100%;
+      padding-bottom: 150px;
+      border: 1px solid gray;
+      border-radius: 10px;
+    }
+
+    .footer-text a button {
+      color: #fafafa;
+      background: #ea7507;
+      border-radius: 5px;
+      padding: 10px 25px;
+      font-weight: bold;
+      border: 2px solid #fcf8f5;
+      transition: ease-in-out 0.3s;
+    }
+
+    .footer-text a button:hover {
+      color: #ea7507;
+      background: #fafafa;
+      border: 2px solid #ea7507;
+
+    }
+
+    @media(max-width:576px) {
+      .footer-img {
+        min-height: 400px;
+        background-position: 80% center;
+      }
+    }
+
+    @media(min-width:576px) and (max-width:967px) {
+      .footer-img {
+        background-position: 70% center;
+      }
+    }
 
 
- .li-link {
+    .li-link {
       color: #ea7507
-    } 
+    }
 
     .footer-link {
       color: #fff;
     }
-    
+
     .footer-link:hover {
       color: #ea7507;
     }
-     .social-icon:hover {
+
+    .social-icon:hover {
       transform: translatey(-8px);
       box-shadow: 0px 10px 35px #ea7507;
     }
-     .social-links {
+
+    .social-links {
       display: flex;
       gap: 12px;
     }
@@ -355,7 +416,19 @@
     .footer-link:hover {
       color: #ea7507;
     }
-  
+
+    @media(max-width:767px) {
+      .footer-col {
+        text-align: center;
+      }
+    }
+
+    @media(max-width:767px) {
+      .social-links {
+        justify-content: center;
+        display: flex;
+      }
+    }
   </style>
 </head>
 
@@ -387,159 +460,164 @@
               <a class="nav-link" href="index.html.html #contact-us">CONTACT</a>
             </li>
           </ul>
-          <button type="button" class="btn join-btn  fw-bold  fs-5 me-5">
-            <a class="nav-link p-0 text-light " href="join-now.html"> <span class="text-light">JOIN NOW</span></a>
-          </button>
+          <a href="join-now.html">
+            <button type="button"> JOIN NOW</button>
+          </a>
+
         </div>
       </div>
     </nav>
   </div>
-    <div class="container-fluid p-0 border-bottom">
-  <div class="header-img">
-    <div class="header-text pt-5 ps-5">
-      <p class="theme-org fs-4  fw-bold">__STRENGTH TRAINING</p>
-      <h1>BUILD YOUR <br> <span>STRENGTH</span></h1>
-      <p class="text-light">Lift Push Grow. our strength trainning programs <br>are desgined
-        to help you build muscle and power.
-      </p>
-      <a href="join-now.html"><button type="button" class="btn">JOIN NOW</button></a>
+  <div class="container-fluid p-0 border-bottom">
+    <div class="header-img">
+      <div class="header-text pt-5 ps-5">
+        <p class="theme-org fs-4  fw-bold">__STRENGTH TRAINING</p>
+        <h1>BUILD YOUR <br> <span>STRENGTH</span></h1>
+        <p class="text-light">Lift Push Grow. our strength trainning programs <br>are desgined
+          to help you build muscle and power.
+        </p>
+        <a href="join-now.html">
+          <button type="button" class="btn">JOIN NOW</button>
+        </a>
+      </div>
     </div>
-  </div>
   </div>
   <!-- card............ -->
   <div class="container-fluid pt-3">
     <div class="container">
-    <div class="strength-gallery-text">
-      <p class="theme-org fs-5 ps-2 fw-bold m-0 pt-3">OUR TRAINING</p>
-      <h2 class="ps-2 fw-bold">STRENGTH TRAINING <span>WORKOUTS</span></h2>
-      <p class="ps-2 text-light">Target every muscle group with effective strength training
-        <br>workouts desgined for maximum results.
-      </p>
-      <div class="row pt-3">
-        <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
-          <div class="card choose-card">
-            <div class="card-img">
-              <img src="images/strength-card-img-2.jpg" alt="" width="100%">
-              <div class="card-body bg-dark">
-                <div class="fonts d-flex">
-                  <div class="strength d-flex">
-                    <i class="fa-solid fa-dumbbell"></i>
-                    <p class="text-light p-0 ps-2 fw-bold"> WEIGHT TRAINING <br>
-                      <span>Build Functional strength with free weights.</span>
-                    </p>
+      <div class="strength-gallery-text">
+        <p class="theme-org fs-5 ps-2 fw-bold m-0 pt-3">OUR TRAINING</p>
+        <h2 class="ps-2 fw-bold">STRENGTH TRAINING <span>WORKOUTS</span></h2>
+        <p class="ps-2 text-light">Target every muscle group with effective strength training
+          <br>workouts desgined for maximum results.
+        </p>
+        <div class="row pt-3">
+          <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
+            <div class="card choose-card">
+              <div class="card-img">
+                <img src="images/strength-card-img-2.jpg" alt="" width="100%">
+                <div class="card-body bg-dark">
+                  <div class="fonts d-flex">
+                    <div class="strength d-flex">
+                      <i class="fa-solid fa-dumbbell"></i>
+                      <p class="text-light p-0 ps-2 fw-bold"> WEIGHT TRAINING <br>
+                        <span>Build Functional strength with free weights.</span>
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
 
-         <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
-          <div class="card choose-card">
-            <div class="card-img">
-              <img src="images/strength-card-img-1.jpg" alt="" width="100%">
-              <div class="card-body bg-dark">
-                <div class="fonts d-flex">
-                  <div class="strength d-flex">
-                    <i class="fa-solid fa-dumbbell"></i>
-                    <p class="text-light p-0 ps-2 fw-bold">MACHINE TRAINING <br>
-                      <span>Get a targeted workout with advanced machines</span>
-                    </p>
+          <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
+            <div class="card choose-card">
+              <div class="card-img">
+                <img src="images/strength-card-img-1.jpg" alt="" width="100%">
+                <div class="card-body bg-dark">
+                  <div class="fonts d-flex">
+                    <div class="strength d-flex">
+                      <i class="fa-solid fa-dumbbell"></i>
+                      <p class="text-light p-0 ps-2 fw-bold">MACHINE TRAINING <br>
+                        <span>Get a targeted workout with advanced machines</span>
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
 
-         <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
-          <div class="card choose-card">
-            <div class="card-img">
-              <img src="images/strength-card-img-3.jpeg" alt="" width="100%">
-              <div class="card-body bg-dark">
-                <div class="fonts d-flex">
-                  <div class="strength d-flex">
-                   <i class="fa-brands fa-strava"></i>
-                    <p class="text-light p-0 ps-2 fw-bold">STRENGTH PROGRESS <br>
-                      <span>Follow Structure programs for real  progress.</span>
-                    </p>
+          <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
+            <div class="card choose-card">
+              <div class="card-img">
+                <img src="images/strength-card-img-3.jpeg" alt="" width="100%">
+                <div class="card-body bg-dark">
+                  <div class="fonts d-flex">
+                    <div class="strength d-flex">
+                      <i class="fa-brands fa-strava"></i>
+                      <p class="text-light p-0 ps-2 fw-bold">STRENGTH PROGRESS <br>
+                        <span>Follow Structure programs for real progress.</span>
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
 
+        </div>
       </div>
     </div>
-  </div>
   </div>
   <!-- why choose.......... -->
   <div class="container-fluid">
     <div class="text-center whychoose-text fst-italic">
-    <!-- <h2 class="text-light  pt-4 pb-3 fw-bold">WHY CHOOSE <span class="theme-org">STRENGTH TRAINING?</span></h2> -->
-     <p class="text-light fw-bold m-0">WHY CHOOSE</p>
-     <h1 class="fw-bold">STRENGTH <span>TRAINING</span></h1>
+      <!-- <h2 class="text-light  pt-4 pb-3 fw-bold">WHY CHOOSE <span class="theme-org">STRENGTH TRAINING?</span></h2> -->
+      <p class="text-light fw-bold m-0">WHY CHOOSE</p>
+      <h1 class="fw-bold">STRENGTH <span>TRAINING</span></h1>
     </div>
     <div class="row pt-3">
       <div class="col-12 col-sm-6 col-lg-3">
         <div class="card card-img  pt-5">
-            <div class="why-choose text-center">
-        <i class="fa-solid fa-person-running  theme-org text-center"></i>
-      <h4>INCREASE MUSCLE MASS</h4>
-      <p>Build Lean Muscle</p>
-       </div>
-      </div>
+          <div class="why-choose text-center">
+            <i class="fa-solid fa-person-running  theme-org text-center"></i>
+            <h4>INCREASE MUSCLE MASS</h4>
+            <p>Build Lean Muscle</p>
+          </div>
+        </div>
       </div>
       <div class="col-12 col-sm-6 col-lg-3 pb-2 border-middle">
         <div class="card card-img  pt-5">
-            <div class="why-choose text-center">
-       <i class="fa-solid fa-bolt theme-org text-center"></i>
-      <h4>BOOST METABOLISM</h4>
-      <p>Build More Calories</p>
-       </div>
-      </div>
+          <div class="why-choose text-center">
+            <i class="fa-solid fa-bolt theme-org text-center"></i>
+            <h4>BOOST METABOLISM</h4>
+            <p>Build More Calories</p>
+          </div>
+        </div>
       </div>
       <div class="col-12 col-sm-6 col-lg-3 pb-2">
-         <div class="card card-img  pt-5">
-            <div class="why-choose text-center">
-     <i class="fa-solid fa-person-running theme-org"></i>
-      <h4>IMPROVE PERFORMANCE</h4>
-      <p>Be Stronger in everything</p>
-       </div>
-      </div>
+        <div class="card card-img  pt-5">
+          <div class="why-choose text-center">
+            <i class="fa-solid fa-person-running theme-org"></i>
+            <h4>IMPROVE PERFORMANCE</h4>
+            <p>Be Stronger in everything</p>
+          </div>
+        </div>
       </div>
       <div class="col-12 col-sm-6 col-lg-3 pb-2 border-middle">
         <div class="card card-img  pt-5">
-            <div class="why-choose text-center">
-     <i class="fa-solid fa-heart-pulse theme-org"></i>
-      <h4>IMPROVE PERFORMANCE</h4>
-      <p>Be Stronger in everything</p>
-       </div>
-      </div>
+          <div class="why-choose text-center">
+            <i class="fa-solid fa-heart-pulse theme-org"></i>
+            <h4>IMPROVE PERFORMANCE</h4>
+            <p>Be Stronger in everything</p>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 
-    <div class="container-fluid pt-5 pb-3">
-      <div class="footer-img ">
-        <div class="footer-text  pt-5 ps-5">
+  <div class="container-fluid pt-5 pb-3">
+    <div class="footer-img ">
+      <div class="footer-text  pt-5 ps-5">
         <p class="theme-org fs-4 fw-bold m-0">READY TO GET STRONGER?</p>
         <h1 class="text-light fw-bold">JOIN THE <span class="theme-org">FITZONE</span> FAMILY</h1>
-        <p class="text-light">Start your strength training journey today  and see the difference.</p>
-       <a href="join-now.html"> <button type="button" class="btn">JOIN NOW</button></a>
-        </div>
+        <p class="text-light">Start your strength training journey today and see the difference.</p>
+        <a href="join-now.html">
+          <button type="button">JOIN NOW</button>
+        </a>
       </div>
     </div>
+  </div>
 
 
 
-<!-- contact-ussss........... -->
-     <div class="container-fluid bg-dark" id="contact">
+  <!-- contact-ussss........... -->
+  <div class="container-fluid bg-dark" id="contact">
     <div class="row pt-5">
-      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5">
+      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5 footer-col">
         <a class="navbar-brand header-logo" href="#"> <img src="images/logo.png" class="logo" alt=""></a>
-        <p class="text-light 4"> Transform Your Body, Strengthen your mind, and achieve 
+        <p class="text-light 4"> Transform Your Body, Strengthen your mind, and achieve
           your fitness goals with fitzone. your journey to a stronger you starts here
         </p>
         <div class="social-links">
@@ -549,8 +627,8 @@
           <a href="" class="social-icon text-light"><i class="fa-brands fa-linkedin-in"></i></a>
         </div>
       </div>
-<!-- quick-links......... -->
-      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5">
+      <!-- quick-links......... -->
+      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5 footer-col">
         <h3 class="text-light ps-2 ">QUICK LINKS</h3>
 
         <div class="pb-2 ps-3">
@@ -577,7 +655,7 @@
 
 
 
-      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5 ">
+      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5  footer-col">
         <h3 class="text-light ps-2 ">OUR SERVICES</h3>
 
         <div class="pb-2 ps-3">
@@ -600,14 +678,14 @@
           <i class="fa-solid fa-chevron-right li-link"></i> <a href="yoga & Flexibilty.html"
             class=" text-decoration-none fw-bold footer-link"> Yoga & Flexibility</a><br>
         </div>
-         <div class="pb-2 ps-3">
+        <div class="pb-2 ps-3">
           <i class="fa-solid fa-chevron-right li-link"></i> <a href="Diet-and-Nutrition.html"
             class=" text-decoration-none fw-bold footer-link"> Diet & Nutrition</a><br>
         </div>
       </div>
 
-<!-- contact-us......... -->
-      <div class="col-12 col-sm-12 col-md-6  col-lg-3 footer mb-5  ">
+      <!-- contact-us......... -->
+      <div class="col-12 col-sm-12 col-md-6  col-lg-3 footer mb-5  footer-col ">
         <h3 class="text-light ps-2 pb-2 ">GET IN TOUCH</h3>
         <div class="text-light ps-3 pb-3">
           <i class="fa-solid fa-location-dot  li-link"></i>
@@ -630,7 +708,7 @@
       </div>
     </div>
 
-    
+
 </body>
 
 </html>

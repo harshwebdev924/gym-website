@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>yoga & flexibilty</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>yoga & flexibilty</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
@@ -12,8 +13,8 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playwrite+DE+SAS+Guides&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
     rel="stylesheet">
-    <style>
-         html,
+  <style>
+    html,
     body {
 
       margin: 0;
@@ -59,8 +60,33 @@
       height: 70px;
       object-fit: contain;
     }
-     .header-img{
-       background-image:url(images/header-img-yoga\ flexibilty.jpeg) ;
+
+    .nav-link {
+      color: white !important;
+      transition: 0.3s;
+    }
+
+    .nav-link:hover {
+      color: #ea7507 !important
+    }
+
+    .navbar-collapse button {
+      background-color: transparent;
+      color: #fafafa;
+      font-size: 20px;
+      border: 2px solid #ea7507;
+      border-radius: 10px;
+      margin-right: 20px;
+      padding: 5px 15px;
+      transition: 0.3s;
+    }
+
+    .navbar-collapse button:hover {
+      box-shadow: 1px 1px 9px #ea7507;
+    }
+
+    .header-img {
+      background-image: url(images/header-img-yoga\ flexibilty.jpeg);
       background-size: cover;
       background-position: center;
       width: 100%;
@@ -69,7 +95,7 @@
       margin-top: 100px;
     }
 
-     .header-img h1 {
+    .header-img h1 {
       color: #fafafa;
       ;
       font-size: 55px;
@@ -89,12 +115,20 @@
     }
 
     .header-text button {
-      border: 1px solid #ea7507;
+      border: 2px solid #f5f2f0;
       background-color: #ea7507;
       padding: 10px 25px;
-      color: #000000;
+      color: #fafafa;
       font-weight: bold;
       border-radius: 20px;
+      font-size: 18px;
+      transition: 0.3s ease-in-out;
+    }
+
+    .header-text button:hover {
+      background-color: #fafafa;
+      color: #ea7507;
+      border: 2px solid #ea7507;
     }
 
     @media(min-width:576px) and (max-width:1267px) {
@@ -127,16 +161,18 @@
         font-size: 50px;
       }
     }
-    
-    
-    .yoga-of-benefits-text h1{
+
+
+    .yoga-of-benefits-text h1 {
       color: #fafafa;
       font-size: 40px;
     }
-    .yoga-of-benefits-text span{
+
+    .yoga-of-benefits-text span {
       color: #ea7507;
       font-size: 40px;
     }
+
     .card-text {
       line-height: 0.9;
     }
@@ -153,6 +189,7 @@
       align-items: center;
       margin-top: 10px;
     }
+
     /* @media(min-width:991px) and (max-width:1358){
       .card-title{
         font-size: 30px;
@@ -166,6 +203,7 @@
     .yoga-gallery-text span {
       color: #ea7507;
     }
+
     .yoga {
       padding-left: 10px;
     }
@@ -198,129 +236,156 @@
       font-weight: lighter;
       color: #fdfcfa;
     }
-    @media(min-width:944px) and (max-width:1126px){
-      .yoga i{
+
+    @media(min-width:944px) and (max-width:1126px) {
+      .yoga i {
         width: 60px;
         height: 60px;
-        font-size:28px;
+        font-size: 28px;
         padding: 15px 0px;
       }
-      .yoga p{
-        font-size:18px
+
+      .yoga p {
+        font-size: 18px
       }
-      .yoga span{
-        font-size:15px;
+
+      .yoga span {
+        font-size: 15px;
       }
-    }
-     .choose-card{
-        transform :scale(1);
-                 transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1),
-        box-shadow 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
-    }
-    .choose-card:hover{
-                transition: ease-in 0.4s;
-        transform: translatey(-8px);
-        box-shadow: 0px 0px 8px hsl(27, 85%, 61%);
     }
 
-    
-    @media(min-width:834px) and (max-width:944px){
-      .yoga i{
+    .choose-card {
+      transform: scale(1);
+      transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1),
+        box-shadow 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    .choose-card:hover {
+      transition: ease-in 0.4s;
+      transform: translatey(-8px);
+      box-shadow: 0px 0px 8px hsl(27, 85%, 61%);
+    }
+
+
+    @media(min-width:834px) and (max-width:944px) {
+      .yoga i {
         width: 40px;
         height: 35px;
-        font-size:20px;
+        font-size: 20px;
         padding: 15px 0px;
       }
-      .yoga p{
-        font-size:15px
+
+      .yoga p {
+        font-size: 15px
       }
-      .yoga span{
-        font-size:12px;
+
+      .yoga span {
+        font-size: 12px;
       }
     }
-    
-     @media(min-width:768px) and (max-width:991px){
-      .yoga i{
+
+    @media(min-width:768px) and (max-width:991px) {
+      .yoga i {
         width: 33px;
         height: 33px;
-        font-size:17px;
+        font-size: 17px;
         padding: 0px 0px;
       }
-      .yoga p{
-        font-size:12px
-      }
-      .yoga span{
-        font-size:10px;
-      }
-    }
-    @media(min-width:991px) and (max-width:1198px){
-      .yoga p{
-        font-size:16px;
-      }
-      .yoga span{
-        font-size:15px;
-      }
-    }
-    @media(min-width:1198px) and (max-width:1400px){
+
       .yoga p {
-        font-size:20px;
+        font-size: 12px
+      }
+
+      .yoga span {
+        font-size: 10px;
       }
     }
 
-    .choose-card{
-        transform :scale(1);
-                 transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1),
+    @media(min-width:991px) and (max-width:1198px) {
+      .yoga p {
+        font-size: 16px;
+      }
+
+      .yoga span {
+        font-size: 15px;
+      }
+    }
+
+    @media(min-width:1198px) and (max-width:1400px) {
+      .yoga p {
+        font-size: 20px;
+      }
+    }
+
+    .choose-card {
+      transform: scale(1);
+      transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1),
         box-shadow 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
     }
-    .choose-card:hover{
-                transition: ease-in 0.4s;
-        transform: translatey(-8px);
-        box-shadow: 0px 0px 8px hsl(27, 85%, 61%);
-    }
-     .footer-img{
-  background-image: url(images/WhatsApp\ Image\ 2026-11-25\ at\ 1.56.59\ PM.jpeg);
-  background-size: cover;
-  background-position: center;
-  width: 100%;
-    padding-bottom: 150px;
-  border: 1px solid gray;
-  border-radius: 10px;
-}
-.footer-text button{
-  border: 1px solid #ea7507;
-  background-color: #ea7507;
-  padding: 10px 25px;
-  color: black;
-  font-weight: bold;
 
-}
-@media(max-width:576px){
-  .footer-img{
-    min-height: 400px;
-    background-position: 80% center;
-  }
-}
-@media(min-width:576px) and (max-width:967px){
-  .footer-img{
-    background-position:70% center;
-  }
-}
-.li-link {
+    .choose-card:hover {
+      transition: ease-in 0.4s;
+      transform: translatey(-8px);
+      box-shadow: 0px 0px 8px hsl(27, 85%, 61%);
+    }
+
+    .footer-img {
+      background-image: url(images/WhatsApp\ Image\ 2026-11-25\ at\ 1.56.59\ PM.jpeg);
+      background-size: cover;
+      background-position: center;
+      width: 100%;
+      padding-bottom: 150px;
+      border: 1px solid gray;
+      border-radius: 10px;
+    }
+
+    .footer-text a button {
+      color: #fafafa;
+      background: #ea7507;
+      border-radius: 5px;
+      padding: 10px 25px;
+      font-weight: bold;
+      border: 2px solid #fcf8f5;
+      transition: ease-in-out 0.3s;
+    }
+
+    .footer-text a button:hover {
+      color: #ea7507;
+      background: #fafafa;
+      border: 2px solid #ea7507;
+    }
+
+    @media(max-width:576px) {
+      .footer-img {
+        min-height: 400px;
+        background-position: 80% center;
+      }
+    }
+
+    @media(min-width:576px) and (max-width:967px) {
+      .footer-img {
+        background-position: 70% center;
+      }
+    }
+
+    .li-link {
       color: #ea7507
-    } 
+    }
 
     .footer-link {
       color: #fff;
     }
-    
+
     .footer-link:hover {
       color: #ea7507;
     }
-     .social-icon:hover {
+
+    .social-icon:hover {
       transform: translatey(-8px);
       box-shadow: 0px 10px 35px #ea7507;
     }
-     .social-links {
+
+    .social-links {
       display: flex;
       gap: 12px;
     }
@@ -351,13 +416,24 @@
     .footer-link:hover {
       color: #ea7507;
     }
- 
 
+    @media(max-width:767px) {
+      .footer-col {
+        text-align: center;
+      }
+    }
 
-    </style>
+    @media(max-width:767px) {
+      .social-links {
+        justify-content: center;
+        display: flex;
+      }
+    }
+  </style>
 </head>
+
 <body style="background-color: black;">
-     <div class="navbar-header">
+  <div class="navbar-header">
     <nav class="navbar  navbar-expand-lg navbar-dark bg-dark text-center w-100">
       <div class="container-fluid p-0" id="home">
 
@@ -384,23 +460,23 @@
               <a class="nav-link" href="index.html.html #contact-us">CONTACT</a>
             </li>
           </ul>
-          <button type="button" class="btn join-btn  fw-bold  fs-5 me-5">
-            <a class="nav-link p-0 text-light " href="join-now.html"> <span class="text-light">JOIN NOW</span></a>
-          </button>
+          <a href="join-now.html">
+            <button type="button"> JOIN NOW</button>
+          </a>
         </div>
       </div>
     </nav>
   </div>
 
-      <!-- header-images.................... -->
-    <div class="container-fluid p-0 border-bottom">
+  <!-- header-images.................... -->
+  <div class="container-fluid p-0 border-bottom">
     <div class="header-img">
       <div class="header-text pt-5 ps-5">
         <p class="theme-org  fw-bold fs-6 m-0">YOGA & FLEXIBILITY</p>
         <h1>FIND YOUR <br> <span>BALANCE</span></h1>
         <p class="text-light">
-      Improve flexibility, reduce stress and <br>
-      build a stronger, healthier you with yoga.
+          Improve flexibility, reduce stress and <br>
+          build a stronger, healthier you with yoga.
         </p>
         <a href="join-now.html"><button type="button" class="btn">Join Now</button></a>
       </div>
@@ -408,14 +484,14 @@
   </div>
   <div class="container-fluid">
     <div class="yoga-of-benefits-text text-center fst-italic pt-5 pb-4">
-    <h1>BENEFITS OF <span>YOGA & FLEXIBILITY</span></h1>
+      <h1>BENEFITS OF <span>YOGA & FLEXIBILITY</span></h1>
     </div>
-    
+
     <div class="row">
       <div class="col-12 col-sm-6 col-lg-3 mb-3 ">
         <div class="card bg-dark border rounded-3 p-3">
           <div class="text-center card-text">
-           <i class="fa-solid fa-person-praying"></i>
+            <i class="fa-solid fa-person-praying"></i>
             <div class="card-title text-light fw-bold fs-4 pt-2"> BETTER FLEXIBILITY </div>
             <div class="card-text text-light">Move freely and with ease.</div>
           </div>
@@ -424,7 +500,7 @@
 
       <div class="col-12 col-sm-6 col-lg-3 mb-3">
         <div class="text-center card-text bg-dark border rounded-3 p-3">
-        <i class="fa-solid fa-person"></i>
+          <i class="fa-solid fa-person"></i>
           <div class="card-title text-light fw-bold fs-4 pt-2">MIND & BODY BALANCE </div>
           <div class="card-text text-light">Stay calm, focused and centered.
           </div>
@@ -434,7 +510,7 @@
 
       <div class="col-12 col-sm-6 col-lg-3 mb-3">
         <div class="text-center card-text bg-dark rounded-3 border p-3">
-           <i class="fa-solid fa-heart-pulse"></i>
+          <i class="fa-solid fa-heart-pulse"></i>
           <div class="card-title text-light fw-bold fs-4 pt-2">STRESS RELIEF</div>
           <div class="card-text text-light">Reduce stress and feel relaxed.</div>
         </div>
@@ -453,62 +529,63 @@
   <!-- card.................. -->
 
 
-    <div class="container-fluid pt-3">
+  <div class="container-fluid pt-3">
     <div class="container">
-    <div class="yoga-gallery-text">
-      <p class="theme-org fs-5 ps-2 fw-bold m-0 pt-3 ">YOGA & FLEXIBILTY</p>
-      <h2 class="ps-2 fw-bold">FIND YOUR <span>BALANCE</span></h2>
-      <p class="ps-2 text-light">Improve flexibilty, reduce stress and build <br>
-         a stronger healthier body with yoga.
-      </p>
-      <div class="row pt-3">
-        <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
-          <div class="card choose-card">
-            <div class="card-img">
-              <img src="images/yoga-card-img-1.jpeg" alt="" width="100%">
-              <div class="card-body bg-dark">
-                <div class="fonts d-flex">
-                  <div class="yoga d-flex">
-                <i class="fa-solid fa-spa"></i>
-                    <p class="text-light p-0 ps-2 fw-bold">YOGA CLASSES<br>
-                      <span>Find peace, improve focus and strengthen your body</span>
-                    </p>
+      <div class="yoga-gallery-text">
+        <p class="theme-org fs-5 ps-2 fw-bold m-0 pt-3 ">YOGA & FLEXIBILTY</p>
+        <h2 class="ps-2 fw-bold">FIND YOUR <span>BALANCE</span></h2>
+        <p class="ps-2 text-light">Improve flexibilty, reduce stress and build <br>
+          a stronger healthier body with yoga.
+        </p>
+        <div class="row pt-3">
+          <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
+            <div class="card choose-card">
+              <div class="card-img">
+                <img src="images/yoga-card-img-1.jpeg" alt="" width="100%">
+                <div class="card-body bg-dark">
+                  <div class="fonts d-flex">
+                    <div class="yoga d-flex">
+                      <i class="fa-solid fa-spa"></i>
+                      <p class="text-light p-0 ps-2 fw-bold">YOGA CLASSES<br>
+                        <span>Find peace, improve focus and strengthen your body</span>
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
 
-         <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
-          <div class="card choose-card">
-            <div class="card-img">
-              <img src="images/yoga-card-img-2.jpeg" alt="" width="100%">
-              <div class="card-body bg-dark">
-                <div class="fonts d-flex">
-                  <div class="yoga d-flex">
-                    <i class="fa-solid fa-person-praying"></i>
-                    <p class="text-light p-0 ps-2 fw-bold">FLEXIBILITY TRAINING<br>
-                      <span>Improve your flexibilty and prevent injuries.</span>
-                    </p>
+          <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
+            <div class="card choose-card">
+              <div class="card-img">
+                <img src="images/yoga-card-img-2.jpeg" alt="" width="100%">
+                <div class="card-body bg-dark">
+                  <div class="fonts d-flex">
+                    <div class="yoga d-flex">
+                      <i class="fa-solid fa-person-praying"></i>
+                      <p class="text-light p-0 ps-2 fw-bold">FLEXIBILITY TRAINING<br>
+                        <span>Improve your flexibilty and prevent injuries.</span>
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
 
-         <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
-          <div class="card choose-card">
-            <div class="card-img">
-              <img src="images/yoga-card-img-3.jpeg" alt="" width="100%">
-              <div class="card-body bg-dark">
-                <div class="fonts d-flex">
-                  <div class="yoga d-flex">
-                    <i class="fa-solid fa-person-running"></i>
-                    <p class="text-light p-0 ps-2 fw-bold">STRETCH & MOVE<br>
-                      <span>Keep your body loose, active and injury-free.</span>
-                    </p>
+          <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
+            <div class="card choose-card">
+              <div class="card-img">
+                <img src="images/yoga-card-img-3.jpeg" alt="" width="100%">
+                <div class="card-body bg-dark">
+                  <div class="fonts d-flex">
+                    <div class="yoga d-flex">
+                      <i class="fa-solid fa-person-running"></i>
+                      <p class="text-light p-0 ps-2 fw-bold">STRETCH & MOVE<br>
+                        <span>Keep your body loose, active and injury-free.</span>
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -518,27 +595,26 @@
       </div>
     </div>
   </div>
-  </div>
 
   <div class="container-fluid pt-5 pb-3">
-      <div class="footer-img ">
-        <div class="footer-text  pt-5 ps-5">
+    <div class="footer-img ">
+      <div class="footer-text  pt-5 ps-5">
         <p class="theme-org fs-4 fw-bold m-0">READY TO TRANSFORM</p>
         <h1 class="text-light fw-bold">JOIN THE <span class="theme-org">FITZONE</span> FAMILY</h1>
         <p class="text-light">
           Improve flexibilty, reduce stress and build a stronger body with yoga.
         </p>
-       <a href="join-now.html"><button type="button" class="btn">JOIN NOW</button></a>
-        </div>
+        <a href="join-now.html"><button type="button" class="btn">JOIN NOW</button></a>
       </div>
+    </div>
   </div>
 
-   <!-- contact................. -->
-   <div class="container-fluid bg-dark" id="contact">
+  <!-- contact................. -->
+  <div class="container-fluid bg-dark" id="contact">
     <div class="row pt-5">
-      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5">
+      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5 footer-col">
         <a class="navbar-brand header-logo" href="#"> <img src="images/logo.png" class="logo" alt=""></a>
-        <p class="text-light 4"> Transform Your Body, Strengthen your mind, and achieve 
+        <p class="text-light 4"> Transform Your Body, Strengthen your mind, and achieve
           your fitness goals with fitzone. your journey to a stronger you starts here
         </p>
         <div class="social-links">
@@ -548,8 +624,8 @@
           <a href="" class="social-icon text-light"><i class="fa-brands fa-linkedin-in"></i></a>
         </div>
       </div>
-<!-- quick-links......... -->
-      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5">
+      <!-- quick-links......... -->
+      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5 footer-col">
         <h3 class="text-light ps-2 ">QUICK LINKS</h3>
 
         <div class="pb-2 ps-3">
@@ -576,7 +652,7 @@
 
 
 
-      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5 ">
+      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5 footer-col ">
         <h3 class="text-light ps-2 ">OUR SERVICES</h3>
 
         <div class="pb-2 ps-3">
@@ -599,14 +675,14 @@
           <i class="fa-solid fa-chevron-right li-link"></i> <a href="yoga & Flexibilty.html"
             class=" text-decoration-none fw-bold footer-link"> Yoga & Flexibility</a><br>
         </div>
-         <div class="pb-2 ps-3">
+        <div class="pb-2 ps-3">
           <i class="fa-solid fa-chevron-right li-link"></i> <a href="Diet-and-Nutrition.html"
             class=" text-decoration-none fw-bold footer-link"> Diet & Nutrition</a><br>
         </div>
       </div>
 
-<!-- contact-us......... -->
-      <div class="col-12 col-sm-12 col-md-6  col-lg-3 footer mb-5  ">
+      <!-- contact-us......... -->
+      <div class="col-12 col-sm-12 col-md-6  col-lg-3 footer mb-5 footer-col  ">
         <h3 class="text-light ps-2 pb-2 ">GET IN TOUCH</h3>
         <div class="text-light ps-3 pb-3">
           <i class="fa-solid fa-location-dot  li-link"></i>
@@ -629,4 +705,5 @@
       </div>
     </div>
 </body>
+
 </html>

@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Diet and Nutrition</title>
-      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diet and Nutrition</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
@@ -12,8 +13,8 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playwrite+DE+SAS+Guides&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
     rel="stylesheet">
-    <style>
-         html,
+  <style>
+    html,
     body {
 
       margin: 0;
@@ -59,9 +60,34 @@
       height: 70px;
       object-fit: contain;
     }
-     .header-img{
-       /* background-image: url(images/header-images-functional-training.jpeg); */
-       background-image:url(images/header-img-diet-and-nutr.jpeg) ;
+
+    .nav-link {
+      color: white !important;
+      transition: 0.3s;
+    }
+
+    .nav-link:hover {
+      color: #ea7507 !important
+    }
+
+    .navbar-collapse button {
+      background-color: transparent;
+      color: #fafafa;
+      font-size: 20px;
+      border: 2px solid #ea7507;
+      border-radius: 10px;
+      margin-right: 20px;
+      padding: 5px 15px;
+      transition: 0.3s;
+    }
+
+    .navbar-collapse button:hover {
+      box-shadow: 1px 1px 9px #ea7507;
+    }
+
+    .header-img {
+      /* background-image: url(images/header-images-functional-training.jpeg); */
+      background-image: url(images/header-img-diet-and-nutr.jpeg);
       background-size: cover;
       background-position: center;
       width: 100%;
@@ -70,7 +96,7 @@
       margin-top: 100px;
     }
 
-        .header-img h1 {
+    .header-img h1 {
       color: #fafafa;
       ;
       font-size: 50px;
@@ -90,12 +116,20 @@
     }
 
     .header-text button {
-      border: 1px solid #ea7507;
+      border: 2px solid #f5f2f0;
       background-color: #ea7507;
       padding: 10px 25px;
-      color: #000000;
+      color: #fafafa;
       font-weight: bold;
       border-radius: 20px;
+      font-size: 18px;
+      transition: 0.3s ease-in-out;
+    }
+
+    .header-text button:hover {
+      background-color: #fafafa;
+      color: #ea7507;
+      border: 2px solid #ea7507;
     }
 
     @media(min-width:576px) and (max-width:1267px) {
@@ -128,7 +162,8 @@
         font-size: 45px;
       }
     }
-     .whychoose-diet-nutr {
+
+    .whychoose-diet-nutr {
       line-height: 0.8;
     }
 
@@ -145,6 +180,7 @@
     .whychoose-diet-nutr span {
       color: #ea7507;
     }
+
     .card-text {
       line-height: 0.9;
     }
@@ -161,16 +197,19 @@
       align-items: center;
       margin-top: 10px;
     }
-     @media(max-width:576px){
-      .whychoose-diet-nutr h1{
-        font-size:30px;
+
+    @media(max-width:576px) {
+      .whychoose-diet-nutr h1 {
+        font-size: 30px;
       }
     }
-    @media(min-width:576px) and (max-width:976px){
-      .whychoose-diet-nutr h1{
-        font-size:45px;
+
+    @media(min-width:576px) and (max-width:976px) {
+      .whychoose-diet-nutr h1 {
+        font-size: 45px;
       }
     }
+
     .diet-nutr-gallery-text h2 {
       color: aliceblue;
     }
@@ -178,6 +217,7 @@
     .diet-nutr-gallery-text span {
       color: #ea7507;
     }
+
     .diet-nutr {
       padding-left: 10px;
     }
@@ -210,129 +250,156 @@
       font-weight: lighter;
       color: #fdfcfa;
     }
-    @media(min-width:944px) and (max-width:1126px){
-      .diet-nutr i{
+
+    @media(min-width:944px) and (max-width:1126px) {
+      .diet-nutr i {
         width: 60px;
         height: 60px;
-        font-size:28px;
+        font-size: 28px;
         padding: 15px 0px;
       }
-      .diet-nutr p{
-        font-size:18px
+
+      .diet-nutr p {
+        font-size: 18px
       }
-      .diet-nutr span{
-        font-size:15px;
+
+      .diet-nutr span {
+        font-size: 15px;
       }
-    }
-     .choose-card{
-        transform :scale(1);
-                 transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1),
-        box-shadow 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
-    }
-    .choose-card:hover{
-                transition: ease-in 0.4s;
-        transform: translatey(-8px);
-        box-shadow: 0px 0px 8px hsl(27, 85%, 61%);
     }
 
-    
-    @media(min-width:834px) and (max-width:944px){
-      .diet-nutr i{
+    .choose-card {
+      transform: scale(1);
+      transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1),
+        box-shadow 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    .choose-card:hover {
+      transition: ease-in 0.4s;
+      transform: translatey(-8px);
+      box-shadow: 0px 0px 8px hsl(27, 85%, 61%);
+    }
+
+
+    @media(min-width:834px) and (max-width:944px) {
+      .diet-nutr i {
         width: 40px;
         height: 35px;
-        font-size:20px;
+        font-size: 20px;
         padding: 15px 0px;
       }
-      .diet-nutr p{
-        font-size:15px
+
+      .diet-nutr p {
+        font-size: 15px
       }
-      .diet-nutr span{
-        font-size:12px;
+
+      .diet-nutr span {
+        font-size: 12px;
       }
     }
-    
-     @media(min-width:768px) and (max-width:991px){
-      .diet-nutr i{
+
+    @media(min-width:768px) and (max-width:991px) {
+      .diet-nutr i {
         width: 33px;
         height: 33px;
-        font-size:17px;
+        font-size: 17px;
         padding: 0px 0px;
       }
-      .diet-nutr p{
-        font-size:12px
-      }
-      .diet-nutr span{
-        font-size:10px;
-      }
-    }
-    @media(min-width:991px) and (max-width:1198px){
-      .diet-nutr p{
-        font-size:16px;
-      }
-      .diet-nutr span{
-        font-size:15px;
-      }
-    }
-    @media(min-width:1198px) and (max-width:1400px){
+
       .diet-nutr p {
-        font-size:20px;
+        font-size: 12px
+      }
+
+      .diet-nutr span {
+        font-size: 10px;
       }
     }
 
-    .choose-card{
-        transform :scale(1);
-                 transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1),
+    @media(min-width:991px) and (max-width:1198px) {
+      .diet-nutr p {
+        font-size: 16px;
+      }
+
+      .diet-nutr span {
+        font-size: 15px;
+      }
+    }
+
+    @media(min-width:1198px) and (max-width:1400px) {
+      .diet-nutr p {
+        font-size: 20px;
+      }
+    }
+
+    .choose-card {
+      transform: scale(1);
+      transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1),
         box-shadow 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
     }
-    .choose-card:hover{
-                transition: ease-in 0.4s;
-        transform: translatey(-8px);
-        box-shadow: 0px 0px 8px hsl(27, 85%, 61%);
-    }
-     .footer-img{
-  background-image: url(images/footer-img-diet-&-nutr.jpeg);
-  background-size: cover;
-  background-position: center;
-  width: 100%;
-    padding-bottom: 150px;
-  border: 1px solid gray;
-  border-radius: 10px;
-}
-.footer-text button{
-  border: 1px solid #ea7507;
-  background-color: #ea7507;
-  padding: 10px 25px;
-  color: black;
-  font-weight: bold;
 
-}
-@media(max-width:576px){
-  .footer-img{
-    min-height: 400px;
-    background-position: 80% center;
-  }
-}
-@media(min-width:576px) and (max-width:967px){
-  .footer-img{
-    background-position:70% center;
-  }
-}
-.li-link {
+    .choose-card:hover {
+      transition: ease-in 0.4s;
+      transform: translatey(-8px);
+      box-shadow: 0px 0px 8px hsl(27, 85%, 61%);
+    }
+
+    .footer-img {
+      background-image: url(images/footer-img-diet-&-nutr.jpeg);
+      background-size: cover;
+      background-position: center;
+      width: 100%;
+      padding-bottom: 150px;
+      border: 1px solid gray;
+      border-radius: 10px;
+    }
+
+    .footer-text a button {
+      color: #fafafa;
+      background: #ea7507;
+      border-radius: 5px;
+      padding: 10px 25px;
+      font-weight: bold;
+      border: 2px solid #fcf8f5;
+      transition: ease-in-out 0.3s;
+    }
+
+    .footer-text a button:hover {
+      color: #ea7507;
+      background: #fafafa;
+      border: 2px solid #ea7507;
+    }
+
+    @media(max-width:576px) {
+      .footer-img {
+        min-height: 400px;
+        background-position: 80% center;
+      }
+    }
+
+    @media(min-width:576px) and (max-width:967px) {
+      .footer-img {
+        background-position: 70% center;
+      }
+    }
+
+    .li-link {
       color: #ea7507
-    } 
+    }
 
     .footer-link {
       color: #fff;
     }
-    
+
     .footer-link:hover {
       color: #ea7507;
     }
-     .social-icon:hover {
+
+    .social-icon:hover {
       transform: translatey(-8px);
       box-shadow: 0px 10px 35px #ea7507;
     }
-     .social-links {
+
+    .social-links {
       display: flex;
       gap: 12px;
     }
@@ -363,12 +430,25 @@
     .footer-link:hover {
       color: #ea7507;
     }
- 
-    </style>
+
+    @media(max-width:767px) {
+      .footer-col {
+        text-align: center;
+      }
+    }
+
+    @media(max-width:767px) {
+      .social-links {
+        justify-content: center;
+        display: flex;
+      }
+    }
+  </style>
 </head>
+
 <body style="background-color: black;">
-    <!-- navbar............. -->
-    <div class="navbar-header">
+  <!-- navbar............. -->
+  <div class="navbar-header">
     <nav class="navbar  navbar-expand-lg navbar-dark bg-dark text-center w-100">
       <div class="container-fluid p-0" id="home">
 
@@ -395,40 +475,40 @@
               <a class="nav-link" href="index.html.html #contact-us">CONTACT</a>
             </li>
           </ul>
-          <button type="button" class="btn join-btn  fw-bold  fs-5 me-5">
-            <a class="nav-link p-0 text-light" href="join-now.html"> <span class="text-light">JOIN NOW</span></a>
-          </button>
+          <a href="join-now.html">
+            <button type="button">JOIN NOW</button>
+          </a>
         </div>
       </div>
     </nav>
   </div>
 
-    <!-- header-images.................... -->
-    <div class="container-fluid p-0 border-bottom">
+  <!-- header-images.................... -->
+  <div class="container-fluid p-0 border-bottom">
     <div class="header-img">
       <div class="header-text pt-5 ps-5">
         <p class="theme-org  fw-bold fs-6 m-0">DIET & NUTRITION</p>
         <h1>EAT SMARTER BUILD <br> <span>A STRONGER YOU</span></h1>
         <p class="text-light">
-            Fuel your body with the right nutritions. Discover healthy eating <br>
-            habits, balanced meal plans and expert gudance to achieve your fitness goal.
+          Fuel your body with the right nutritions. Discover healthy eating <br>
+          habits, balanced meal plans and expert gudance to achieve your fitness goal.
         </p>
-        <a href="join-now.html"><button type="button" class="btn">Join Now</button></a>
+        <a href="join-now.html"><button type="button" class="btn">JOIN NOW</button></a>
       </div>
     </div>
   </div>
-     <!--why-choose-diet-and-nutrition ..................... -->
+  <!--why-choose-diet-and-nutrition ..................... -->
   <div class="container-fluid">
-     <div class="text-center whychoose-diet-nutr mt-5">
+    <div class="text-center whychoose-diet-nutr mt-5">
       <p class="m-0 fw-bold">WHY CHOOSE</p>
       <h1 class="text-light fw-bold fst-italic pb-4">DIET & <span> NUTRITION </span></h1>
-      </div>
-      <div class="row">
+    </div>
+    <div class="row">
 
       <div class="col-12 col-sm-6 col-lg-3 mb-3 ">
         <div class="card bg-dark border rounded-3 p-3">
           <div class="text-center card-text">
-          <i class="fa-solid fa-utensils"></i>
+            <i class="fa-solid fa-utensils"></i>
             <div class="card-title text-light fw-bold fs-4 pt-2">Meal Plans</div>
             <div class="card-text text-light">Meal plans desgined for your fitness goals.</div>
           </div>
@@ -437,7 +517,7 @@
 
       <div class="col-12 col-sm-6 col-lg-3 mb-3">
         <div class="text-center card-text bg-dark border rounded-3 p-3">
-        <i class="fa-solid fa-user-doctor"></i>
+          <i class="fa-solid fa-user-doctor"></i>
           <div class="card-title text-light fw-bold fs-4 pt-2">Expert Guidance</div>
           <div class="card-text text-light"> Get expert tips for healthier food choices.
           </div>
@@ -463,64 +543,65 @@
     </div>
   </div>
 
-   <!-- Diet & Nutrition-card................... -->
+  <!-- Diet & Nutrition-card................... -->
   <div class="container-fluid pt-3">
     <div class="container">
-    <div class="diet-nutr-gallery-text">
-      <p class="theme-org fs-5 ps-2 fw-bold m-0 pt-3">FUNCTIONAL TRAINING</p>
-      <h2 class="ps-2 fw-bold">FUNCTIONAL FITNESS<span> TRAINING</span></h2>
-      <p class="ps-2 text-light">Build Strength, improve balance and enhance flrxibility with <br>
-        functional workouts desgined to improve everyday perfomance.
+      <div class="diet-nutr-gallery-text">
+        <p class="theme-org fs-5 ps-2 fw-bold m-0 pt-3">FUNCTIONAL TRAINING</p>
+        <h2 class="ps-2 fw-bold">FUNCTIONAL FITNESS<span> TRAINING</span></h2>
+        <p class="ps-2 text-light">Build Strength, improve balance and enhance flrxibility with <br>
+          functional workouts desgined to improve everyday perfomance.
 
-      </p>
-      <div class="row pt-3">
-        <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
-          <div class="card choose-card">
-            <div class="card-img">
-              <img src="images/diet-&-nutr-card-img-1.jpeg" alt="" width="100%">
-              <div class="card-body bg-dark">
-                <div class="fonts d-flex">
-                  <div class="diet-nutr d-flex">
-               <i class="fa-solid fa-dumbbell"></i>
-                    <p class="text-light p-0 ps-2 fw-bold">Protein Power<br>
-                      <span>Fuel your muscles with protien-rich foods.</span>
-                    </p>
+        </p>
+        <div class="row pt-3">
+          <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
+            <div class="card choose-card">
+              <div class="card-img">
+                <img src="images/diet-&-nutr-card-img-1.jpeg" alt="" width="100%">
+                <div class="card-body bg-dark">
+                  <div class="fonts d-flex">
+                    <div class="diet-nutr d-flex">
+                      <i class="fa-solid fa-dumbbell"></i>
+                      <p class="text-light p-0 ps-2 fw-bold">Protein Power<br>
+                        <span>Fuel your muscles with protien-rich foods.</span>
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
 
-         <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
-          <div class="card choose-card">
-            <div class="card-img">
-              <img src="images/diet-&-nutr-card-img-2.jpeg" alt="" width="100%">
-              <div class="card-body bg-dark">
-                <div class="fonts d-flex">
-                  <div class="diet-nutr d-flex">
-                 <i class="fa-solid fa-weight-scale"></i>
-                    <p class="text-light p-0 ps-2 fw-bold">Weight Management<br>
-                      <span>Maintain a healthy weight with balanced nutrition</span>
-                    </p>
+          <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
+            <div class="card choose-card">
+              <div class="card-img">
+                <img src="images/diet-&-nutr-card-img-2.jpeg" alt="" width="100%">
+                <div class="card-body bg-dark">
+                  <div class="fonts d-flex">
+                    <div class="diet-nutr d-flex">
+                      <i class="fa-solid fa-weight-scale"></i>
+                      <p class="text-light p-0 ps-2 fw-bold">Weight Management<br>
+                        <span>Maintain a healthy weight with balanced nutrition</span>
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
 
-         <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
-          <div class="card choose-card">
-            <div class="card-img">
-              <img src="images/diet-&-nutr-card-img-3.jpeg" alt="" width="100%">
-              <div class="card-body bg-dark">
-                <div class="fonts d-flex">
-                  <div class="diet-nutr d-flex">
-                  <i class="fa-solid fa-user-doctor"></i>
-                    <p class="text-light p-0 ps-2 fw-bold">Nutrition Coaching<br>
-                      <span>Get guidance to improve your daily diet.</span>
-                    </p>
+          <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
+            <div class="card choose-card">
+              <div class="card-img">
+                <img src="images/diet-&-nutr-card-img-3.jpeg" alt="" width="100%">
+                <div class="card-body bg-dark">
+                  <div class="fonts d-flex">
+                    <div class="diet-nutr d-flex">
+                      <i class="fa-solid fa-user-doctor"></i>
+                      <p class="text-light p-0 ps-2 fw-bold">Nutrition Coaching<br>
+                        <span>Get guidance to improve your daily diet.</span>
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -530,27 +611,26 @@
       </div>
     </div>
   </div>
-</div>
 
-<!-- footer-img -->
+  <!-- footer-img -->
   <div class="container-fluid pt-5 pb-3">
-      <div class="footer-img ">
-        <div class="footer-text  pt-5 ps-5">
+    <div class="footer-img ">
+      <div class="footer-text  pt-5 ps-5">
         <p class="theme-org fs-4 fw-bold m-0">EAT HEALTHY<span class="text-light">,</span> LIVE STRONG</p>
         <h1 class="text-light fw-bold">JOIN THE <span class="theme-org">FITZONE</span> FAMILY</h1>
         <p class="text-light">Make Every Meal Count. Build a Healthier you!</p>
         <button type="button" class="btn">JOIN NOW</button>
-        </div>
       </div>
     </div>
   </div>
- 
-     <!-- contact................. -->
-   <div class="container-fluid bg-dark" id="contact">
+  </div>
+
+  <!-- contact................. -->
+  <div class="container-fluid bg-dark" id="contact">
     <div class="row pt-5">
-      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5">
+      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5 footer-col">
         <a class="navbar-brand header-logo" href="#"> <img src="images/logo.png" class="logo" alt=""></a>
-        <p class="text-light 4"> Transform Your Body, Strengthen your mind, and achieve 
+        <p class="text-light 4"> Transform Your Body, Strengthen your mind, and achieve
           your fitness goals with fitzone. your journey to a stronger you starts here
         </p>
         <div class="social-links">
@@ -560,8 +640,8 @@
           <a href="" class="social-icon text-light"><i class="fa-brands fa-linkedin-in"></i></a>
         </div>
       </div>
-<!-- quick-links......... -->
-      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5">
+      <!-- quick-links......... -->
+      <div class=" col-12 col-sm-12 col-md-6 col-lg-3 footer mb-5 footer-col">
         <h3 class="text-light ps-2 ">QUICK LINKS</h3>
 
         <div class="pb-2 ps-3">
@@ -588,7 +668,7 @@
 
 
 
-      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5 ">
+      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5 footer-col ">
         <h3 class="text-light ps-2 ">OUR SERVICES</h3>
 
         <div class="pb-2 ps-3">
@@ -611,14 +691,14 @@
           <i class="fa-solid fa-chevron-right li-link"></i> <a href="yoga & Flexibilty.html"
             class=" text-decoration-none fw-bold footer-link"> Yoga & Flexibility</a><br>
         </div>
-         <div class="pb-2 ps-3">
+        <div class="pb-2 ps-3">
           <i class="fa-solid fa-chevron-right li-link"></i> <a href="Diet-and-Nutrition.html"
             class=" text-decoration-none fw-bold footer-link"> Diet & Nutrition</a><br>
         </div>
       </div>
 
-<!-- contact-us......... -->
-      <div class="col-12 col-sm-12 col-md-6  col-lg-3 footer mb-5  ">
+      <!-- contact-us......... -->
+      <div class="col-12 col-sm-12 col-md-6  col-lg-3 footer mb-5 footer-col">
         <h3 class="text-light ps-2 pb-2 ">GET IN TOUCH</h3>
         <div class="text-light ps-3 pb-3">
           <i class="fa-solid fa-location-dot  li-link"></i>
@@ -641,4 +721,5 @@
       </div>
     </div>
 </body>
+
 </html>

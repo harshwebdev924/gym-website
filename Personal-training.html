@@ -61,6 +61,30 @@
       object-fit: contain;
     }
 
+    .nav-link {
+      color: white !important;
+      transition: 0.3s;
+    }
+
+    .nav-link:hover {
+      color: #ea7507 !important
+    }
+
+    .navbar-collapse button {
+      background-color: transparent;
+      color: #fafafa;
+      font-size: 20px;
+      border: 2px solid #ea7507;
+      border-radius: 10px;
+      margin-right: 20px;
+      padding: 5px 15px;
+      transition: 0.3s;
+    }
+
+    .navbar-collapse button:hover {
+      box-shadow: 1px 1px 9px #ea7507;
+    }
+
     .header-img {
       background-image: url(images/WhatsApp\ Image\ 2026-11-06\ at\ 10.51.15\ AM.jpeg);
       background-size: cover;
@@ -92,12 +116,20 @@
     }
 
     .header-text button {
-      border: 1px solid #ea7507;
+      border: 2px solid #f5f2f0;
       background-color: #ea7507;
       padding: 10px 25px;
-      color: #000000;
+      color: #fafafa;
       font-weight: bold;
       border-radius: 20px;
+      font-size: 18px;
+      transition: 0.3s ease-in-out;
+    }
+
+    .header-text button:hover {
+      background-color: #fafafa;
+      color: #ea7507;
+      border: 2px solid #ea7507;
     }
 
     @media(min-width:576px) and (max-width:1267px) {
@@ -149,7 +181,7 @@
       color: #ea7507;
     }
 
-   
+
     .card-text {
       line-height: 0.9;
     }
@@ -166,25 +198,28 @@
       align-items: center;
       margin-top: 10px;
     }
-    @media(max-width:576px){
-      .whychoose-prsnl-tr h1{
-        font-size:30px;
+
+    @media(max-width:576px) {
+      .whychoose-prsnl-tr h1 {
+        font-size: 30px;
       }
     }
-    @media(min-width:576px) and (max-width:976px){
-      .whychoose-prsnl-tr h1{
-        font-size:45px;
+
+    @media(min-width:576px) and (max-width:976px) {
+      .whychoose-prsnl-tr h1 {
+        font-size: 45px;
       }
     }
 
 
-     .prsnl-tr-gallery-text h2 {
+    .prsnl-tr-gallery-text h2 {
       color: aliceblue;
     }
 
     .prsnl-tr-gallery-text span {
       color: #ea7507;
     }
+
     .prsnl-tr {
       padding-left: 10px;
     }
@@ -217,130 +252,156 @@
       font-weight: lighter;
       color: #fdfcfa;
     }
-    @media(min-width:944px) and (max-width:1126px){
-      .prsnl-tr i{
+
+    @media(min-width:944px) and (max-width:1126px) {
+      .prsnl-tr i {
         width: 60px;
         height: 60px;
-        font-size:28px;
+        font-size: 28px;
         padding: 15px 0px;
       }
-      .prsnl-tr p{
-        font-size:18px
+
+      .prsnl-tr p {
+        font-size: 18px
       }
-      .prsnl-tr span{
-        font-size:15px;
+
+      .prsnl-tr span {
+        font-size: 15px;
       }
-    }
-     .choose-card{
-        transform :scale(1);
-                 transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1),
-        box-shadow 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
-    }
-    .choose-card:hover{
-                transition: ease-in 0.4s;
-        transform: translatey(-8px);
-        box-shadow: 0px 0px 8px hsl(27, 85%, 61%);
     }
 
-    
-    @media(min-width:834px) and (max-width:944px){
-      .prsnl-tr i{
+    .choose-card {
+      transform: scale(1);
+      transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1),
+        box-shadow 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    .choose-card:hover {
+      transition: ease-in 0.4s;
+      transform: translatey(-8px);
+      box-shadow: 0px 0px 8px hsl(27, 85%, 61%);
+    }
+
+
+    @media(min-width:834px) and (max-width:944px) {
+      .prsnl-tr i {
         width: 40px;
         height: 35px;
-        font-size:20px;
+        font-size: 20px;
         padding: 15px 0px;
       }
-      .prsnl-tr p{
-        font-size:15px
+
+      .prsnl-tr p {
+        font-size: 15px
       }
-      .prsnl-tr span{
-        font-size:12px;
+
+      .prsnl-tr span {
+        font-size: 12px;
       }
     }
-    
-     @media(min-width:768px) and (max-width:991px){
-      .prsnl-tr i{
+
+    @media(min-width:768px) and (max-width:991px) {
+      .prsnl-tr i {
         width: 33px;
         height: 33px;
-        font-size:17px;
+        font-size: 17px;
         padding: 0px 0px;
       }
-      .prsnl-tr p{
-        font-size:12px
-      }
-      .prsnl-tr span{
-        font-size:10px;
-      }
-    }
-    @media(min-width:991px) and (max-width:1198px){
-      .prsnl-tr p{
-        font-size:16px;
-      }
-      .prsnl-tr span{
-        font-size:15px;
-      }
-    }
-    @media(min-width:1198px) and (max-width:1400px){
+
       .prsnl-tr p {
-        font-size:20px;
+        font-size: 12px
+      }
+
+      .prsnl-tr span {
+        font-size: 10px;
       }
     }
 
-    .choose-card{
-        transform :scale(1);
-                 transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1),
+    @media(min-width:991px) and (max-width:1198px) {
+      .prsnl-tr p {
+        font-size: 16px;
+      }
+
+      .prsnl-tr span {
+        font-size: 15px;
+      }
+    }
+
+    @media(min-width:1198px) and (max-width:1400px) {
+      .prsnl-tr p {
+        font-size: 20px;
+      }
+    }
+
+    .choose-card {
+      transform: scale(1);
+      transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1),
         box-shadow 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
     }
-    .choose-card:hover{
-                transition: ease-in 0.4s;
-        transform: translatey(-8px);
-        box-shadow: 0px 0px 8px hsl(27, 85%, 61%);
+
+    .choose-card:hover {
+      transition: ease-in 0.4s;
+      transform: translatey(-8px);
+      box-shadow: 0px 0px 8px hsl(27, 85%, 61%);
     }
 
-       .footer-img{
-  background-image: url(images/footer-image-prsnl-training.jpeg);
-  background-size: cover;
-  background-position: center;
-  width: 100%;
-    padding-bottom: 150px;
-  border: 1px solid gray;
-  border-radius: 10px;
-}
-.footer-text button{
-  border: 1px solid #ea7507;
-  background-color: #ea7507;
-  padding: 10px 25px;
-  color: black;
-  font-weight: bold;
+    .footer-img {
+      background-image: url(images/footer-image-prsnl-training.jpeg);
+      background-size: cover;
+      background-position: center;
+      width: 100%;
+      padding-bottom: 150px;
+      border: 1px solid gray;
+      border-radius: 10px;
+    }
 
-}
-@media(max-width:576px){
-  .footer-img{
-    min-height: 400px;
-    background-position: 80% center;
-  }
-}
-@media(min-width:576px) and (max-width:967px){
-  .footer-img{
-    background-position:70% center;
-  }
-}
-  .li-link {
+    .footer-text a button {
+      color: #fafafa;
+      background: #ea7507;
+      border-radius: 5px;
+      padding: 10px 25px;
+      font-weight: bold;
+      border: 2px solid #fcf8f5;
+      transition: ease-in-out 0.3s;
+    }
+
+    .footer-text a button:hover {
+      color: #ea7507;
+      background: #fafafa;
+      border: 2px solid #ea7507;
+    }
+
+    @media(max-width:576px) {
+      .footer-img {
+        min-height: 400px;
+        background-position: 80% center;
+      }
+    }
+
+    @media(min-width:576px) and (max-width:967px) {
+      .footer-img {
+        background-position: 70% center;
+      }
+    }
+
+    .li-link {
       color: #ea7507
-    } 
+    }
 
     .footer-link {
       color: #fff;
     }
-    
+
     .footer-link:hover {
       color: #ea7507;
     }
-     .social-icon:hover {
+
+    .social-icon:hover {
       transform: translatey(-8px);
       box-shadow: 0px 10px 35px #ea7507;
     }
-     .social-links {
+
+    .social-links {
       display: flex;
       gap: 12px;
     }
@@ -371,8 +432,19 @@
     .footer-link:hover {
       color: #ea7507;
     }
- 
 
+    @media(max-width:767px) {
+      .footer-col {
+        text-align: center;
+      }
+    }
+
+    @media(max-width:767px) {
+      .social-links {
+        justify-content: center;
+        display: flex;
+      }
+    }
   </style>
 </head>
 
@@ -404,9 +476,9 @@
               <a class="nav-link" href="index.html.html #contact-us">CONTACT</a>
             </li>
           </ul>
-          <button type="button" class="btn join-btn  fw-bold  fs-5 me-5">
-            <a class="nav-link p-0 text-light " href="join-now.html"> <span class="text-light">JOIN NOW</span></a>
-          </button>
+          <a href="join-now.html">
+            <button type="button"> JOIN NOW</button>
+          </a>
         </div>
       </div>
     </nav>
@@ -420,7 +492,7 @@
           Work with certified trainers and get personalized <br>
           training plan to reach your fitness goals faster
         </p>
-       <a href="join-now.html"><button type="button" class="btn">Join Now</button></a>
+        <a href="join-now.html"><button type="button" class="btn">Join Now</button></a>
       </div>
     </div>
   </div>
@@ -428,8 +500,8 @@
     <div class="text-center whychoose-prsnl-tr mt-5">
       <p class="m-0 fw-bold">WHY CHOOSE</p>
       <h1 class="text-light fw-bold fst-italic pb-4">PERSONAL <span> TRAINING </span></h1>
-      </div>
-    
+    </div>
+
     <div class="row">
 
       <div class="col-12 col-sm-6 col-lg-3 mb-3 ">
@@ -444,7 +516,7 @@
 
       <div class="col-12 col-sm-6 col-lg-3 mb-3">
         <div class="text-center card-text bg-dark border rounded-3 p-3">
-        <i class="fa-solid fa-user"></i>
+          <i class="fa-solid fa-user"></i>
           <div class="card-title text-light fw-bold fs-4 pt-2">EXPERT TRAINERS </div>
           <div class="card-text text-light"> Train with certified professionals.
           </div>
@@ -472,62 +544,63 @@
   <!-- card.................. -->
 
 
-    <div class="container-fluid pt-3">
+  <div class="container-fluid pt-3">
     <div class="container">
-    <div class="prsnl-tr-gallery-text">
-      <p class="theme-org fs-5 ps-2 fw-bold m-0 pt-3">PERSONAL TRAINING</p>
-      <h2 class="ps-2 fw-bold">PERSONALIZED FITNESS <span>TRAINING</span></h2>
-      <p class="ps-2 text-light">Get expert guidance and personalized  workout to build
-         <br> strength and achieve your fitness goals.
-      </p>
-      <div class="row pt-3">
-        <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
-          <div class="card choose-card">
-            <div class="card-img">
-              <img src="images/prsnl-tr-card-img-1.jpeg" alt="" width="100%">
-              <div class="card-body bg-dark">
-                <div class="fonts d-flex">
-                  <div class="prsnl-tr d-flex">
-                 <i class="fa-solid fa-person-walking"></i>
-                    <p class="text-light p-0 ps-2 fw-bold"> STRENGTH TRAINNING <br>
-                      <span>Build muscle strength, improve power a stronger body.</span>
-                    </p>
+      <div class="prsnl-tr-gallery-text">
+        <p class="theme-org fs-5 ps-2 fw-bold m-0 pt-3">PERSONAL TRAINING</p>
+        <h2 class="ps-2 fw-bold">PERSONALIZED FITNESS <span>TRAINING</span></h2>
+        <p class="ps-2 text-light">Get expert guidance and personalized workout to build
+          <br> strength and achieve your fitness goals.
+        </p>
+        <div class="row pt-3">
+          <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
+            <div class="card choose-card">
+              <div class="card-img">
+                <img src="images/prsnl-tr-card-img-1.jpeg" alt="" width="100%">
+                <div class="card-body bg-dark">
+                  <div class="fonts d-flex">
+                    <div class="prsnl-tr d-flex">
+                      <i class="fa-solid fa-person-walking"></i>
+                      <p class="text-light p-0 ps-2 fw-bold"> STRENGTH TRAINNING <br>
+                        <span>Build muscle strength, improve power a stronger body.</span>
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
 
-         <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
-          <div class="card choose-card">
-            <div class="card-img">
-              <img src="images/prsnl-tr-card-img-2.jpeg" alt="" width="100%">
-              <div class="card-body bg-dark">
-                <div class="fonts d-flex">
-                  <div class="prsnl-tr d-flex">
-                    <i class="fa-solid fa-link"></i>
-                    <p class="text-light p-0 ps-2 fw-bold">FUNCTIONAL TRAINING<br>
-                      <span>Improve balance, flexibilty and overall body coordination.</span>
-                    </p>
+          <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
+            <div class="card choose-card">
+              <div class="card-img">
+                <img src="images/prsnl-tr-card-img-2.jpeg" alt="" width="100%">
+                <div class="card-body bg-dark">
+                  <div class="fonts d-flex">
+                    <div class="prsnl-tr d-flex">
+                      <i class="fa-solid fa-link"></i>
+                      <p class="text-light p-0 ps-2 fw-bold">FUNCTIONAL TRAINING<br>
+                        <span>Improve balance, flexibilty and overall body coordination.</span>
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
 
-         <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
-          <div class="card choose-card">
-            <div class="card-img">
-              <img src="images/prsnl-tr-card-img-3.jpeg" alt="" width="100%">
-              <div class="card-body bg-dark">
-                <div class="fonts d-flex">
-                  <div class="prsnl-tr d-flex">
-                  <i class="fa-solid fa-dumbbell"></i>
-                    <p class="text-light p-0 ps-2 fw-bold">PERSONAL COACHING<br>
-                      <span>Get expert  workouts to achieve your fitness goals.</span>
-                    </p>
+          <div class="col-lg-4 col-md-4 col-sm-12 pb-3">
+            <div class="card choose-card">
+              <div class="card-img">
+                <img src="images/prsnl-tr-card-img-3.jpeg" alt="" width="100%">
+                <div class="card-body bg-dark">
+                  <div class="fonts d-flex">
+                    <div class="prsnl-tr d-flex">
+                      <i class="fa-solid fa-dumbbell"></i>
+                      <p class="text-light p-0 ps-2 fw-bold">PERSONAL COACHING<br>
+                        <span>Get expert workouts to achieve your fitness goals.</span>
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -536,26 +609,25 @@
         </div>
       </div>
     </div>
-  </div>
   </div>
   </div>
   <!-- footer-img -->
   <div class="container-fluid pt-5 pb-3">
-      <div class="footer-img ">
-        <div class="footer-text  pt-5 ps-5">
+    <div class="footer-img ">
+      <div class="footer-text  pt-5 ps-5">
         <p class="theme-org fs-4 fw-bold m-0">READY TO TRANSFORM</p>
         <h1 class="text-light fw-bold">JOIN THE <span class="theme-org">FITZONE</span> FAMILY</h1>
         <p class="text-light">Start your personal training journey today?</p>
         <a href="join-now.html"><button type="button" class="btn">JOIN NOW</button></a>
-        </div>
       </div>
     </div>
   </div>
-   <div class="container-fluid bg-dark" id="contact">
+  </div>
+  <div class="container-fluid bg-dark" id="contact">
     <div class="row pt-5">
-      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5">
+      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5 footer-col">
         <a class="navbar-brand header-logo" href="#"> <img src="images/logo.png" class="logo" alt=""></a>
-        <p class="text-light 4"> Transform Your Body, Strengthen your mind, and achieve 
+        <p class="text-light 4"> Transform Your Body, Strengthen your mind, and achieve
           your fitness goals with fitzone. your journey to a stronger you starts here
         </p>
         <div class="social-links">
@@ -565,8 +637,8 @@
           <a href="" class="social-icon text-light"><i class="fa-brands fa-linkedin-in"></i></a>
         </div>
       </div>
-<!-- quick-links......... -->
-      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5">
+      <!-- quick-links......... -->
+      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5 footer-col">
         <h3 class="text-light ps-2 ">QUICK LINKS</h3>
 
         <div class="pb-2 ps-3">
@@ -593,7 +665,7 @@
 
 
 
-      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5 ">
+      <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5 footer-col ">
         <h3 class="text-light ps-2 ">OUR SERVICES</h3>
 
         <div class="pb-2 ps-3">
@@ -616,14 +688,14 @@
           <i class="fa-solid fa-chevron-right li-link"></i> <a href="yoga & Flexibilty.html"
             class=" text-decoration-none fw-bold footer-link"> Yoga & Flexibility</a><br>
         </div>
-         <div class="pb-2 ps-3">
+        <div class="pb-2 ps-3">
           <i class="fa-solid fa-chevron-right li-link"></i> <a href="Diet-and-Nutrition.html"
             class=" text-decoration-none fw-bold footer-link"> Diet & Nutrition</a><br>
         </div>
       </div>
 
-<!-- contact-us......... -->
-      <div class="col-12 col-sm-12 col-md-6  col-lg-3 footer mb-5  ">
+      <!-- contact-us......... -->
+      <div class="col-12 col-sm-12 col-md-6  col-lg-3 footer mb-5 footer-col  ">
         <h3 class="text-light ps-2 pb-2 ">GET IN TOUCH</h3>
         <div class="text-light ps-3 pb-3">
           <i class="fa-solid fa-location-dot  li-link"></i>

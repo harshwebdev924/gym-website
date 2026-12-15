@@ -44,6 +44,33 @@
             object-fit: contain;
         }
 
+        .nav-link {
+            color: white !important;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover {
+            color: #ea7507 !important
+        }
+
+        .navbar-collapse button {
+            background-color: transparent;
+            color: #fafafa;
+            font-size: 20px;
+            border: 2px solid #ea7507;
+            border-radius: 10px;
+            margin-right: 20px;
+            padding: 5px 15px;
+            transition: 0.3s;
+            box-shadow: 1px 1px 9px #ea7507;
+        }
+
+        /* .navbar-collapse button:hover{ */
+        /* background-color: #eaea; */
+        /* color: #ea7507; */
+        /* border: 2px solid #fafafa; */
+
+
         .header-img {
             /* background-image: url(images/header-images-functional-training.jpeg); */
             background-image: url(images/header-img-join-now.jpeg);
@@ -186,19 +213,22 @@
         .gym-fees:hover i {
             color: #ea7507;
         }
-        .join-now{
+
+        .join-now {
             background-color: #ea7507;
             color: #000000;
             font-weight: bold;
             font-size: 20px;
 
         }
-        .join-now i{
+
+        .join-now i {
             color: #000000;
         }
-        .social-icon{
+
+        .social-icon-join {
             width: 40px;
-            height:40px;
+            height: 40px;
             border: 2px solid #ea7507;
             background-color: #fafafa;
             color: #000000;
@@ -206,19 +236,80 @@
             text-align: center;
             padding-top: 10px;
             margin-right: 20px;
-            font-size:18px;
+            font-size: 18px;
             text-decoration: none;
             transition: all 0.4s ease;
-            overflow: hidden ;
+            overflow: hidden;
         }
-        .social-icon:hover{
+
+        .social-icon-join:hover {
             transform: translatey(-8px);
             box-shadow: 0px 10px 35px #ea7507;
         }
 
 
+        .li-link {
+            color: #ea7507
+        }
 
-</style>
+        .footer-link {
+            color: #fff;
+        }
+
+        .footer-link:hover {
+            color: #ea7507;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 12px;
+        }
+
+        .social-icon {
+            width: 50px;
+            height: 50px;
+            border: 2px solid #ea7507;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            text-decoration: none;
+            transition: all 0.4s ease;
+            overflow: hidden;
+        }
+
+        .social-icon:hover {
+            transform: translatey(-8px);
+            box-shadow: 0px 10px 35px #ea7507;
+        }
+
+
+        .li-link {
+            color: #ea7507;
+        }
+
+        .footer-link {
+            color: #fff;
+        }
+
+        .footer-link:hover {
+            color: #ea7507;
+        }
+
+        @media(max-width:767px) {
+            .footer-col {
+                text-align: center;
+            }
+        }
+
+        @media(max-width:767px) {
+            .social-links {
+                justify-content: center;
+                display: flex;
+            }
+        }
+    </style>
 </head>
 
 <body style="background-color: black;">
@@ -234,7 +325,8 @@
                 <div class="collapse navbar-collapse" id="navbarNav">
                     <ul class="navbar-nav mx-auto">
                         <li class="nav-item active fw-bold">
-                            <a class="nav-link  nav-links p-2 " aria-current="page" href="index.html.html #home">HOME</a>
+                            <a class="nav-link  nav-links p-2 " aria-current="page"
+                                href="index.html.html #home">HOME</a>
                         </li>
                         <li class="nav-item fw-bold">
                             <a class="nav-link " href="index.html.html #about-us ">ABOUT </a>
@@ -249,9 +341,10 @@
                             <a class="nav-link" href="index.html.html #contact-us">CONTACT</a>
                         </li>
                     </ul>
-                    <button type="button" class="btn join-btn  fw-bold  fs-5 me-5">
-                        <a class="nav-link p-0 text-light " href=""> <span class="text-light">JOIN NOW</span></a>
-                    </button>
+                    <a href="join-now.html">
+                        <button type="button"> JOIN NOW
+                        </button>
+                    </a>
                 </div>
             </div>
         </nav>
@@ -305,7 +398,7 @@
 
                 <p class="text-light pt-3 fs-4">Select Membership plan</p>
 
-                    <div class="row p-3">
+                <div class="row p-3">
                     <div class="col-4 ">
                         <a href="" class=" text-decoration-none">
                             <div class="card bg-transparent border">
@@ -340,23 +433,124 @@
                             </div>
                         </a>
                     </div>
-                   
+
                 </div>
-                    <button type="button" class="form-control join-now"><i class="fa-solid fa-upload"></i>  Submit Now</button>
-                  <div class="'border-bottom" >
-                        <p class="text-light border-bottom text-center"> 
-                            <span class="bg-dark fw-bold"  style="position: relative; top: 10px; border: 1px solid white; padding:5px; border-radius: 50%;" >
-                             OR  </span>
-                        </p>
-                    </div>
-                    <div class="font text-center">
-                        <a href=""><i class="fa-brands fa-google social-icon"></i></a>
-                        <a href=""><i class="fa-brands fa-facebook-f  social-icon"></i></a>
-                        <a href=""><i class="fa-brands fa-instagram  social-icon"></i></a>
-                    </div>
+                <button type="button" class="form-control join-now"><i class="fa-solid fa-upload"></i> Submit
+                    Now</button>
+                <div class="'border-bottom">
+                    <p class="text-light border-bottom text-center">
+                        <span class="bg-dark fw-bold"
+                            style="position: relative; top: 10px; border: 1px solid white; padding:5px; border-radius: 50%;">
+                            OR </span>
+                    </p>
+                </div>
+                <div class="font text-center">
+                    <a href=""><i class="fa-brands fa-google social-icon-join"></i></a>
+                    <a href=""><i class="fa-brands fa-facebook-f  social-icon-join"></i></a>
+                    <a href=""><i class="fa-brands fa-instagram  social-icon-join"></i></a>
+                </div>
             </div>
         </div>
     </div>
+
+
+    <!-- contact-ussss........... -->
+    <div class="container-fluid bg-dark" id="contact">
+        <div class="row pt-5">
+            <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5  footer-col">
+                <a class="navbar-brand header-logo" href="#"> <img src="images/logo.png" class="logo" alt=""></a>
+                <p class="text-light 4"> Transform Your Body, Strengthen your mind, and achieve
+                    your fitness goals with fitzone. your journey to a stronger you starts here
+                </p>
+                <div class="social-links">
+                    <a href="" class="social-icon text-light"><i class="fa-brands fa-facebook-f "></i></a>
+                    <a href="" class="social-icon text-light"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="" class="social-icon text-light "><i class="fa-brands fa-instagram"></i></a>
+                    <a href="" class="social-icon text-light"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <!-- quick-links......... -->
+            <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5  footer-col">
+                <h3 class="text-light ps-2 ">QUICK LINKS</h3>
+
+                <div class="pb-2 ps-3">
+                    <i class="fa-solid fa-chevron-right li-link "></i> <a href="index.html.html  #home"
+                        class=" text-decoration-none fw-bold footer-link"> Home</a><br>
+                </div>
+                <div class="pb-2 ps-3">
+                    <i class="fa-solid fa-chevron-right li-link"></i> <a href="index.html.html #about-us"
+                        class=" text-decoration-none fw-bold  footer-link"> About Us</a><br>
+                </div>
+                <div class="pb-2 ps-3">
+                    <i class="fa-solid fa-chevron-right li-link"></i> <a href="index.html.html #services"
+                        class=" text-decoration-none fw-bold footer-link"> Services</a><br>
+                </div>
+                <div class="pb-2 ps-3">
+                    <i class="fa-solid fa-chevron-right li-link"></i> <a href="index.html.html #plans"
+                        class=" text-decoration-none fw-bold footer-link"> Membership Plans</a><br>
+                </div>
+                <div class="pb-2 ps-3">
+                    <i class="fa-solid fa-chevron-right li-link"></i> <a href="index.html.html #contact-us"
+                        class=" text-decoration-none fw-bold footer-link"> Contact Us</a><br>
+                </div>
+            </div>
+
+
+
+            <div class=" col-12 col-sm-12 col-md-6 col-lg-3  footer mb-5  footer-col ">
+                <h3 class="text-light ps-2 ">OUR SERVICES</h3>
+
+                <div class="pb-2 ps-3">
+                    <i class="fa-solid fa-chevron-right li-link "></i> <a href="strength-training.html"
+                        class=" text-decoration-none fw-bold footer-link">Strength Training</a><br>
+                </div>
+                <div class="pb-2 ps-3">
+                    <i class="fa-solid fa-chevron-right li-link"></i> <a href="cardio.html"
+                        class=" text-decoration-none fw-bold  footer-link">Cardio & HIIT</a><br>
+                </div>
+                <div class="pb-2 ps-3">
+                    <i class="fa-solid fa-chevron-right li-link"></i> <a href="Personal-training.html"
+                        class=" text-decoration-none fw-bold footer-link"> Personal Training</a><br>
+                </div>
+                <div class="pb-2 ps-3">
+                    <i class="fa-solid fa-chevron-right li-link"></i> <a href="functional-training.html"
+                        class=" text-decoration-none fw-bold footer-link"> Functional training </a><br>
+                </div>
+                <div class="pb-2 ps-3">
+                    <i class="fa-solid fa-chevron-right li-link"></i> <a href="yoga & Flexibilty.html"
+                        class=" text-decoration-none fw-bold footer-link"> Yoga & Flexibility</a><br>
+                </div>
+                <div class="pb-2 ps-3">
+                    <i class="fa-solid fa-chevron-right li-link"></i> <a href="Diet-and-Nutrition.html"
+                        class=" text-decoration-none fw-bold footer-link"> Diet & Nutrition</a><br>
+                </div>
+            </div>
+
+            <!-- contact-us......... -->
+            <div class="col-12 col-sm-12 col-md-6  col-lg-3 footer mb-5 footer-col  ">
+                <h3 class="text-light ps-2 pb-2 ">GET IN TOUCH</h3>
+                <div class="text-light ps-3 pb-3">
+                    <i class="fa-solid fa-location-dot  li-link"></i>
+                    <span class="ps-2"> Muzaffarnagar Uttar Pradesh</span>
+                </div>
+                <div class="text-light ps-3 pb-3">
+                    <i class="fa-solid fa-phone li-link"></i>
+                    <span class="ps-2">+1&nbsp;234 &nbsp;567&nbsp 8900 </span>
+                </div>
+
+                <div class="text-light ps-3 pb-3">
+                    <i class="fa-regular fa-envelope li-link"></i>
+                    <span class="ps-2">fitzonefitness@gmail.com</span>
+                </div>
+                <div class="text-light ps-3 pb-3">
+                    <i class="fa-brands fa-sistrix li-link"></i>
+                    <span class="ps-2">www.fitzonefitness.com </span>
+                </div>
+
+            </div>
+        </div>
+
+
 
 </body>
 
