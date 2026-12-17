@@ -28,19 +28,19 @@
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav mx-auto">
             <li class="nav-item active fw-bold">
-              <a class="nav-link  nav-links p-2 " aria-current="page" href="#home">HOME</a>
+              <a class="nav-link  nav-links p-2 " aria-current="page" href="#home" onclick="hideNavbar()" >HOME</a>
             </li>
             <li class="nav-item fw-bold">
-              <a class="nav-link " href="#about-us">ABOUT </a>
+              <a class="nav-link " href="#about-us" onclick="hideNavbar()">ABOUT </a>
             </li>
             <li class="nav-item  fw-bold">
-              <a class="nav-link" href="#services">SERVICES</a>
+              <a class="nav-link" href="#services" onclick="hideNavbar()">SERVICES</a>
             </li>
             <li class="nav-item fw-bold">
-              <a class="nav-link" href="#plans">PLANS</a>
+              <a class="nav-link" href="#plans" onclick="hideNavbar()">PLANS</a>
             </li>
             <li class="nav-item fw-bold">
-              <a class="nav-link" href="#contact-us">CONTACT</a>
+              <a class="nav-link" href="#contact-us" onclick="hideNavbar()">CONTACT</a>
             </li>
           </ul>
 
@@ -575,7 +575,14 @@
       </div>
     </div>
 
+    <script>
+      function hideNavbar() {
+        let navbar = document.getElementById("navbarNav");
 
+        let bscollpase = bootstrap.Collapse.getOrCreateInstance(navbar);
+        bscollpase.hide();
+      }
+    </script>
 </body>
 
 </html>
