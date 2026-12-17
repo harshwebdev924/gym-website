@@ -132,17 +132,22 @@
       border: 2px solid #ea7507;
     }
 
-    @media(min-width:576px) and (max-width:1267px) {
+     @media(max-width:576px) {
+      .header-img {
+        background-position: 90% center;
+      }
+
+    @media(min-width:576px) and (max-width:991px) {
       .header-img {
         background-position: 80% center;
-        min-height: 600px;
       }
     }
-
-    @media(max-width:576px) {
+   
+      @media(min-width:991px) and (max-width:1290px) {
       .header-img {
         background-position: 80% center;
       }
+    }
 
       .header-img h1 {
         font-size: 40px;
